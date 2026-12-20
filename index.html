@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ProjectBoard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>ProjectBoard 📋</h1>
+
+  <!-- LOGIN -->
+  <div id="loginBox">
+    <h2>Login</h2>
+    <input id="username" placeholder="Enter your name">
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- BOARD -->
+  <div id="board" style="display:none;">
+    <h2 id="welcome"></h2>
+    <input id="taskInput" placeholder="Enter new task...">
+    <input id="assignInput" placeholder="Assign to? Ex: Kaviya">
+    <button onclick="addTask()">Add Task</button>
+
+    <div class="columns">
+      <div class="col">
+        <h3>To Do</h3>
+        <div id="todo"></div>
+      </div>
+      <div class="col">
+        <h3>In Progress</h3>
+        <div id="progress"></div>
+      </div>
+      <div class="col">
+        <h3>Done</h3>
+        <div id="done"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+ 
